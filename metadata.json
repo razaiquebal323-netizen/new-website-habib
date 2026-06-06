@@ -1,0 +1,6 @@
+{
+  "name": "Shah Habib",
+  "description": "An exquisite digital boutique for Shah Habib Luxury Perfumes, illustrating signature notes of rare oud and amber with elegant design and dynamic order booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,305;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --color-prestige-dark: #2d1e16;
+  --color-prestige-gold: #b8860b;
+  --color-prestige-cream: #f2ece4;
+  --color-prestige-ivory: #fcfaf7;
+  --color-prestige-border: #e8dfd3;
+}
+
+/* Base styling and smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #fcfaf7; /* High-end Prestige Ivory BG */
+  color: #2d1e16; /* Deep prestigious chocolate brown body text */
+}
+
+/* Custom luxury effects and utility styles */
+.gold-glow {
+  text-shadow: 0 0 12px rgba(184, 134, 11, 0.25);
+}
+
+.brand-gradient-dark {
+  background: linear-gradient(135deg, #2d1e16 0%, #170f0b 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #dfbc6d 0%, #b8860b 60%, #876004 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
